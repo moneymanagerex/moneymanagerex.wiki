@@ -1,23 +1,29 @@
 ##GitCop examines the commit subject line only.
 
 All lines must be less than 72 characters.
-Format is as follows:
+
+**Format is as follows:**
 ~~~~
 type(Scope.Of.Patch): description
 ~~~~
 
-type - Following pre-defined words.
+**type** - pre-defined words as follows:
 
-feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format
-(Scope.Of.Patch) - cannot contain spaces. Uppercase characters allowed.
+* feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format
 
-description - this is the title for the patch using lower case only
+**(Scope.Of.Patch)** - scope or general area of affected code
 
-no punctuation characters allowed in the description title
-a colon and space must be added to separate the description field
-Extra lines can be added as necessary, with no limitation except for line length.
+* cannot contain spaces.
+* Uppercase characters allowed.
 
-Example of a valid commit description:
+**description** - this is the title for the patch using lower case only
+
+* no punctuation characters allowed in the description title
+* a colon and space must be added to separate the description field
+* Extra lines can be added as necessary, with no limitation except for line length.
+
+___
+**Example of a valid commit description:**
 ~~~~
 fix(Stock.Attachments): added option to add attachments on new stocks
 ~~~~
