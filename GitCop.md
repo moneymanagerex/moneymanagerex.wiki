@@ -1,15 +1,21 @@
-## FYI
-The commit description should be in the following format:
-~~~~
-%{type}(%{scope}): %{description}
-~~~~
-The **description** field should be in lower case only and the **total commit description** must not exceed **72** characters. If necessary, more lines can be added with extra information that can contain upper case characters.
+##GitCop examines the commit subject line only.
 
-***
-An incorrect **type** will result in GitCop sending a warning message like:
+All lines must be less than 72 characters.
+Format is as follows:
+~~~~
+type(Scope.Of.Patch): description
+~~~~
 
-Invalid type. Valid types are **feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format**
-***
+type - Following pre-defined words.
+
+feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format
+(Scope.Of.Patch) - cannot contain spaces. Uppercase characters allowed.
+
+description - this is the title for the patch using lower case only
+
+no punctuation characters allowed in the description title
+a colon and space must be added to separate the description field
+Extra lines can be added as necessary, with no limitation except for line length.
 
 Example of a valid commit description:
 ~~~~
