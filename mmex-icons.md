@@ -1,7 +1,7 @@
 How to create new scalable built-in into c++ code icons:
 1. Open any svg image in Inkscape. For example this one: <img src="https://openclipart.org/image/32px/svg_to_png/222588/cash1.png&disposition=attachment" alt="Money" title="Money by  mfdzg ( https://openclipart.org/user-detail/mfdzg )" /> [link](https://openclipart.org/detail/222588/money) 
 
- 1.1 Open also [link](https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/master/graphics/savings_acc.svg) or ![Heart](https://openclipart.org/image/32px/svg_to_png/21281/pixabella-Red-Glossy-Valentine-Heart.png) [link](https://openclipart.org/detail/21281/red-glossy-valentine-heart)
+ 1.1 Open also [link](https://raw.githubusercontent.com/moneymanagerex/moneymanagerex/master/graphics/savings_acc.svg) or ![Heart](https://openclipart.org/image/32px/svg_to_png/21281/pixabella-Red-Glossy-Valentine-Heart.png) [link](https://openclipart.org/detail/21281/red-glossy-valentine-heart) SVG image.
 
   1.2 Select then copy a heart from image above.
 
