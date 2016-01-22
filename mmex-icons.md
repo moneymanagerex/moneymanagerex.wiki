@@ -18,9 +18,10 @@ How to create new scalable built-in into c++ code icons:
 4. Copy wxWidgets\misc\scripts\png2c.py into the same folder
 
  4.1 Run the Python ctript in command shell:
+~~~~~
        png2c.py cash.png >cash_png.h
        png2c.py cash24.png >>cash_png.h
        png2c.py cash32.png >>cash_png.h
        png2c.py cash48.png >>cash_png.h
- 
+~~~~~ 
 TBC
