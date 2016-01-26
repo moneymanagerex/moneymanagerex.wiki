@@ -37,3 +37,7 @@ git commit -m "Updating the submodule 'ChartNew.js' to the latest version"
 Now push your new version of the main project:
 
 git push origin master
+
+###Tags
+git tag -a v1.2.5 -m "ver. 1.2.5 release"
+git push origin v1.2.5
