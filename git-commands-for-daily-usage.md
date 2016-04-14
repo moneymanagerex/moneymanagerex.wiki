@@ -41,6 +41,7 @@ git push origin master
 ~~~~~
 ###Tags
 ~~~~~
-git tag -a v1.2.5 -m "ver. 1.2.5 release"
-git push origin v1.2.5
+git tag -l
+git tag -a v1.2.8 -m "ver. 1.2.8 release"
+git push origin v1.2.8
 ~~~~~
