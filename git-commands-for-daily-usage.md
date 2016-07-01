@@ -10,7 +10,8 @@ git clone https://github.com/moneymanagerex/moneymanagerex mmex
 
 git submodule update --init
 
-git reset --hard
+git reset --hard<br>
+git reset --mixed
 
 git log --all --pretty=format:"%h %cd %s (%an)" --since='7 days ago'
 
