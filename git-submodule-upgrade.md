@@ -14,9 +14,18 @@
 ~~~~~~
 	git rm --cached 3rd/mongoose	
 ~~~~~~
-5. Delete the now untracked submodule files	rd /S /Q 3rd\mongoose	
-6. revert changes for the .gitmodules file.	git checkout -- .gitmodules	
-7. cd 3d\mongoose
+5. Delete the now untracked submodule files:
+~~~~~~
+	rd /S /Q 3rd\mongoose	
+~~~~~~
+6. revert changes for the .gitmodules file:
+~~~~~~
+	git checkout -- .gitmodules	
+~~~~~~
+7. 
+~~~~~~
+cd 3d\mongoose
+~~~~~~
 8. git reset --hard 36a1927915f966f20486a80070f0428f2606a53a 
 ~~~~~~
 
