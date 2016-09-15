@@ -10,7 +10,10 @@
 [submodule "3rd/mongoose"]
 	url = https://github.com/cesanta/mongoose.git
 ~~~~~~
-4. Run:	~~~~~~	git rm --cached 3rd/mongoose	~~~~~~
+4. Run:	
+~~~~~~
+	git rm --cached 3rd/mongoose	
+~~~~~~
 5. Delete the now untracked submodule files	rd /S /Q 3rd\mongoose	
 6. revert changes for the .gitmodules file.	git checkout -- .gitmodules	
 7. cd 3d\mongoose
