@@ -1,9 +1,13 @@
 - Delete the relevant section from the .gitmodules file.  The section would look similar to:
-~~~~~~
+~~~~~
 [submodule "3rd/mongoose"]
 	path = 3rd/mongoose
 	url = https://github.com/cesanta/mongoose.git
-~~~~~~
+~~~~~
+Command is:
+~~~~~
+git config -f .gitmodules --remove-section submodule.3rd/mongoose
+~~~~~
 - Stage the .gitmodules changes via command line using:
 ~~~~~~
 	git add .gitmodules	
@@ -13,6 +17,9 @@
 [submodule "3rd/mongoose"]
 	url = https://github.com/cesanta/mongoose.git
 ~~~~~~
+~~~~~
+git config -f .git/config --remove-section submodule.3rd/mongoose
+~~~~~
 - Run:	
 ~~~~~~
 	git rm --cached 3rd/mongoose	
