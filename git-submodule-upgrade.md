@@ -4,7 +4,10 @@
 	path = 3rd/mongoose
 	url = https://github.com/cesanta/mongoose.git
 ~~~~~~
-2. Stage the .gitmodules changes via command line using:	git add .gitmodules	
+2. Stage the .gitmodules changes via command line using:
+~~~~~~
+	git add .gitmodules	
+~~~~~~
 3. Delete the relevant section from .git/config, which will look like:
 ~~~~~~
 [submodule "3rd/mongoose"]
@@ -18,15 +21,21 @@
 ~~~~~~
 	rd /S /Q 3rd\mongoose	
 ~~~~~~
-6. revert changes for the .gitmodules file:
+6. 
+~~~~~~
+	git submodule add --force https://github.com/cesanta/mongoose.git 3rd/mongoose
+~~~~~~
+7. revert changes for the .gitmodules file:
 ~~~~~~
 	git checkout -- .gitmodules	
 ~~~~~~
-7. 
+8. 
 ~~~~~~
-cd 3d\mongoose
+	cd 3rd\mongoose
+	git reset --hard 36a1927915f966f20486a80070f0428f2606a53a 
 ~~~~~~
-8. git reset --hard 36a1927915f966f20486a80070f0428f2606a53a 
+9. 
 ~~~~~~
-
+git commit -m "fix(mongoose): upgrade to v 6.5"
+git push -u origin master
 ~~~~~~
