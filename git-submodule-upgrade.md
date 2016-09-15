@@ -1,0 +1,20 @@
+1. Delete the relevant section from the .gitmodules file.  The section would look similar to:
+~~~~~~
+[submodule "3rd/mongoose"]
+	path = 3rd/mongoose
+	url = https://github.com/cesanta/mongoose.git
+~~~~~~
+2. Stage the .gitmodules changes via command line using:	git add .gitmodules	
+3. Delete the relevant section from .git/config, which will look like:
+~~~~~~
+[submodule "3rd/mongoose"]
+	url = https://github.com/cesanta/mongoose.git
+~~~~~~
+4. Run	git rm --cached path/to/submodule	
+5. Delete the now untracked submodule files	rd /S /Q 3rd\mongoose	
+6. revert changes for the .gitmodules file.	git checkout -- .gitmodules	
+7. cd 3d\mongoose
+8. git reset --hard 36a1927915f966f20486a80070f0428f2606a53a 
+~~~~~~
+
+~~~~~~
