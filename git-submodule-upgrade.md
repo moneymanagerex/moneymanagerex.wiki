@@ -29,12 +29,12 @@
 ~~~~~~
 	git checkout -- .gitmodules	
 ~~~~~~
-8. 
+8. Update the submodule to specific tag:
 ~~~~~~
 	cd 3rd\mongoose
-	git reset --hard 36a1927915f966f20486a80070f0428f2606a53a 
+	git reset --hard 6.5 
 ~~~~~~
-9. 
+9. Finally just commit the changes:
 ~~~~~~
 git commit -m "fix(mongoose): upgrade to v 6.5"
 git push -u origin master
