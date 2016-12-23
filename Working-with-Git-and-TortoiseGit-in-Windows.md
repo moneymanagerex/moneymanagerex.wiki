@@ -31,6 +31,8 @@ We can continually keep making small changes and using the **commit** command to
    * This hides any experimentation and mistakes we may have made before.
 6. Now that we are happy with our completed work, we can combine and submit our changes to the main project.
 
+**Note:** It is best to combine our commits before we publish our work using the Git command **push** to any remote repository. Attempts to do this after, will result in a linkage misalignment thus preventing further pushes to that remote repository. To force realignment we will have to **push** using the **Force** option to correct the linkage.
+
 ## Submitting our work to the main project.
 Projects on GitHub are stored as reference repositories. Most projects are write protected so we cannot directly push changes to the main project. To overcome this we need our own reference repository where we can **push** our changes to our reference repository. Within GitHub, we would use the GitHub command **Fork** to obtain our own copy of the reference repository. We could also create our own reference on our local machine as a backup.
 
