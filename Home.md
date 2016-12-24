@@ -10,4 +10,4 @@
 
 [Working with Git and TortoiseGit in Windows](https://github.com/moneymanagerex/moneymanagerex/wiki/Working-with-Git-and-TortoiseGit-in-Windows)
 
-[Submodule-Upgrades-using-TortoiseGit](https://github.com/moneymanagerex/moneymanagerex/wiki/Submodule-Upgrades-using-TortoiseGit)
+[Submodule Upgrades using TortoiseGit](https://github.com/moneymanagerex/moneymanagerex/wiki/Submodule-Upgrades-using-TortoiseGit)
