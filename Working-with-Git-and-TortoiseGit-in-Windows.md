@@ -61,11 +61,15 @@ Projects on GitHub are stored as reference repositories. Most projects are write
    * **origin** and **mmex_local** will have *write* access, and **upstream** will not.
 3. With multiple repositories it is good to use the TortoiseGit command: **Revision Graph**
    * This gives us a graphical representation and linkage of the various repositories.
-4. Use the commands **Fetch and Rebase** or **Pull** to synchronise upstream to our changes.
-5. When all is good, using the references that have *write* access, we use the command **push**
+4. To ensure our changes are up to date, Use the commands **Fetch and Rebase**
+   * This will synchronise our changes to the remote and put our change at the top of the chain.
+5. When we just want to update the remote in order to start to make changes use the command: **Pull**
+   * This will get all the changes to date and incorporate them into our working repository.  
+6. When we have *write* access, we use the command **push** to synchronise our changes to the remote.
    * Example: we select our remote as mmex_local and **push** our commits.
+7. When we don't have *write* access, we use GitHub to create a pull request. 
 
-If our graph does not show us a single link to the repository we want to save to, it is best that we perform a **Fetch and Rebase** against the repository we want to push our changes to. This way, we ensure that the changes are fully compatible with the remote branch. Now we can **push** our changes to our **mmex_local** and GitHub **origin** branches.
+Using the **Revision Graph** will quickly show us if our changes do not align with the remote branch. To realign ourselves with the remote, it is best that we perform a **Fetch and Rebase** against the remote repository we want to push our changes to. This way, we ensure that our changes are fully compatible with the remote branch.
 
 **Fetch and Rebase** collects all the changes that we have made and places them at the front/top of the link chain forming a single link chain. It also allows us to fix any conflicts that may occur between the branches.
 
