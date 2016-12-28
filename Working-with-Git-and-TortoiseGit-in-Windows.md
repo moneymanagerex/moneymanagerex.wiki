@@ -63,7 +63,8 @@ Projects on GitHub are stored as reference repositories. Most projects are write
    * This gives us a graphical representation and linkage of the various repositories.
 4. To ensure our changes are up to date, Use the commands **Fetch and Rebase**
    * This will synchronise our changes to the remote and put our change at the top of the chain.
-5. When we just want to update the remote in order to start to make changes use the command: **Pull**
+5. When we just want to update the remote in order to start making changes
+   * Use the Git command: **Pull**
    * This will get all the changes to date and incorporate them into our working repository.  
 6. When we have *write* access, we use the command **push** to synchronise our changes to the remote.
    * Example: we select our remote as mmex_local and **push** our commits.
