@@ -9,7 +9,7 @@ type(Scope.Of.Patch): description
 
 **type** - pre-defined words as follows:
 
-* feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format
+* feat, fix, docs, style, refactor, perf, test, chore, revert, cleanup, format, doc, clean
 
 **(Scope.Of.Patch)** - scope or general area of affected code
 
