@@ -72,21 +72,34 @@ We could also create our own reference on our local machine as a backup.
    * We could use our GitHub user name as our remote name to our GitHub copy or use the standard naming convention as **upstream** for the main project and **origin** for our GitHub copy.
 
 ## Synchronising our work to other repositories
-1. Selecting our project, use the TortoiseGit command: **Git Sync...**
+1. With multiple repositories it is good to use the TortoiseGit command: **Revision Graph**
+   * This gives us a graphical representation and linkage of the various repositories.
+2. Selecting our project, use the TortoiseGit command: **Git Sync...**
    * This provides us with a variety of options
-2. Using the **Manage** button we can select the name of our required remote URL
+3. Using the **Manage** button we can select the name and branch of our required remote repository.
    * If we have set up our references, we should have **upstream, origin and mmex_local**
    * **origin** and **mmex_local** will have *write* access, and **upstream** will not.
-3. With multiple repositories it is good to use the TortoiseGit command: **Revision Graph**
-   * This gives us a graphical representation and linkage of the various repositories.
-4. To ensure our changes are up to date, Use the commands **Fetch and Rebase**
-   * This will synchronise our changes to the remote and put our change at the top of the chain.
-5. When we just want to update the remote in order to start making changes
+   * We can also view any other repository from another user if we have added it.
+4. When we just want to update the remote in order to start making changes
    * Use the Git command: **Pull**
-   * This will get all the changes to date and incorporate them into our working repository.  
-6. When we have *write* access, we use the command **push** to synchronise our changes to the remote.
+   * This will get all the changes to date and incorporate them into our working repository.
+5. When we want to update all remote repositories
+   * Use the command: **Remote Update**
+   * This gets all the Git reference points of the other repositories.
+6. When we have saved changes, we need to ensure our changes are up to date.
+   * Use the command: **Fetch and Rebase**
+   * This will synchronise our changes to the remote and put our change at the top of the chain.
+7. When we have *write* access, we use the command **push** to synchronise our changes to the remote.
    * Example: we select our remote as mmex_local and **push** our commits.
-7. When we don't have *write* access, we use GitHub to create a pull request. 
+8. When we don't have *write* access, we use GitHub to create a pull request.
+9. When we want to check a repository of another user
+   * Use the command: **Switch/Checkout**
+   * Create a branch that identifies this version
+   * The working area of our repository will be replaced with the code of the remote user
+10. Use the Revision Graph to:
+   * Quickly switch our working area to this branch.
+   * Examine the relationship of all the branches.
+   * Compare differences between the branches
 
 Using the **Revision Graph** will quickly show us if our changes do not align with the remote branch. To realign ourselves with the remote, it is best that we perform a **Fetch and Rebase** against the remote repository we want to push our changes to. This way, we ensure that our changes are fully compatible with the remote branch.
 
