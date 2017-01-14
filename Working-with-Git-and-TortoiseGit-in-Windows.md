@@ -15,10 +15,15 @@ To obtain an established project such as _moneymanagerex_ we would do the follow
 This process will result in a copy of the remote repository downloaded to our machine. Files contained in the .git folder should not be touched as these files hold the git repository information maintained by Git/TortoiseGit for this project.
 
 ## Making changes to our copy of the project
-Any file within the project can now be modified accordingly. Git will track any changes made.
+Any file within the project can now be modified accordingly. We can also add new files.
 
-If we want to keep this change, we would use the TortoiseGit command: **commit..**
-When we make a _commit_, our changes are added to our local git repository only.
+**Adding new files**
+   1. Use the TortoiseGit command: **Add**.
+   2. This tells Git that we have a new file to tracked.
+
+**Our changes are made to our local Git working repository only.**
+   * Use the TortoiseGit command: **commit..** to save any change.
+   * Use the TortoiseGit command: **Revert** to abort any changes made. Changed files end up in the Recycle Bin
 
 ## Combining small changes to a significant change
 As we continually keep making small changes, using the command **commit** to save our changes, Git records all the small change points. While these small changes can assist us when we are developing and debugging, these small commits may serve no useful purpose in keeping them. To combine all these small changes to a single change we would do the following:
