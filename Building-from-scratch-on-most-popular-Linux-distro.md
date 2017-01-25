@@ -43,3 +43,10 @@ setenforce 0<br>
 `git clone https://github.com/moneymanagerex/moneymanagerex`<br>
 `cd moneymanagerex`<br>
 `git submodule update --init`<br>
+
+- now mmex binary may be builded by next command:
+    `mkdir release`<br>
+    `./bootstrap`<br>
+    `cd release`<br>
+    `../configure LIBS="-ldl"`<br>
+    `make`<br>
