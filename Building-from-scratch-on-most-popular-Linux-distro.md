@@ -10,21 +10,37 @@ sudo apt-get install webkitgtk-3.0<br>
 sudo apt-get install lintian<br>
 sudo apt-get install git<br>
 sudo apt-get install subversion</td>
-<td nowrap>yum groupinstall "Development Tools" -y<br>
-yum install python-devel libcanberra-devel<br>
-yum install PackageKit-gtk3-module -y<br>
-# Intall EPEL so you can get few other dependencies<br>
-yum install epel-release -y<br>
-yum install webkitgtk-devel bakefile -y<br>
-<br>
-# Disable Selinux<br>
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux<br>
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config<br>
-setenforce 0<br></td>
-<td nowrap>zypper se -t pattern devel<br>
-zypper install python-devel libcanberra-devel<br>
-TBC
-zypper install install subversion<br>
-<br>
+<td nowrap>`yum groupinstall "Development Tools" -y`<br>
+`yum install python-devel libcanberra-devel`<br>
+`yum install PackageKit-gtk3-module -y`<br>
+# Intall EPEL so you can get <br>few other dependencies<br>
+`yum install epel-release -y`<br>
+`yum install webkitgtk-devel bakefile -y`<br>
+</td>
+<td nowrap>`zypper se -t pattern devel`<br>
+`zypper install python-devel libcanberra-devel`<br>
+
+`zypper install install subversion`<br>
 </td></tl>
 </table>
+
+<div>
+`# Disable Selinux for CentOS<br>
+sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux<br>
+sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config<br>
+setenforce 0<br>
+`
+</dev>
+
+2. Install wxWidgets 3.1.0 or higher
+<table>
+<tr><th>Debian/Ubuntu</th><th>CentOS-7</th><th>SuSe</th></tr>
+<tr><td nowrap><br>
+<td></td><td></td></tl>
+</table>
+
+4. Get mmex source
+`mkdir ~/dev && cd ~/Development`
+`git clone https://github.com/moneymanagerex/moneymanagerex`
+`cd moneymanagerex`
+`git submodule update --init`
