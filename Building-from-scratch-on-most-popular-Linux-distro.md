@@ -39,11 +39,8 @@ setenforce 0<br>
 <td></td><td></td></tl>
 </table>
 
-4. Get mmex source
-`mkdir ~/dev && cd ~/Development`
-
-`git clone https://github.com/moneymanagerex/moneymanagerex`
-
-`cd moneymanagerex`
-
-`git submodule update --init`
+4. Get mmex source<br>
+`mkdir ~/dev && cd ~/Development`<br>
+`git clone https://github.com/moneymanagerex/moneymanagerex`<br>
+`cd moneymanagerex`<br>
+`git submodule update --init`<br>
