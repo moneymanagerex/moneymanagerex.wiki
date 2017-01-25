@@ -44,7 +44,7 @@ setenforce 0<br>
 `cd moneymanagerex`<br>
 `git submodule update --init`<br>
 
-- now mmex binary may be builded by next command:
+- now mmex binary may be builded by next command:<br>
     `mkdir release`<br>
     `./bootstrap`<br>
     `cd release`<br>
