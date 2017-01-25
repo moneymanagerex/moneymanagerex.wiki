@@ -24,6 +24,7 @@ setenforce 0<br></td>
 <td nowrap>zypper se -t pattern devel<br>
 zypper install python-devel libcanberra-devel<br>
 TBC
+zypper install install subversion<br>
 <br>
 </td></tl>
 </table>
