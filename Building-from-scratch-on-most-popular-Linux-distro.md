@@ -8,8 +8,7 @@ sudo apt-get install python-dev<br>
 sudo apt-get install libgtk-3-dev<br>
 sudo apt-get install webkitgtk-3.0<br>
 sudo apt-get install lintian<br>
-sudo apt-get install git<br>
-sudo apt-get install subversion</td>
+sudo apt-get install git</td>
 <td nowrap>`yum groupinstall "Development Tools" -y`<br>
 `yum install python-devel libcanberra-devel`<br>
 `yum install PackageKit-gtk3-module -y`<br>
