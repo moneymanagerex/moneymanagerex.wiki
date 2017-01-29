@@ -33,7 +33,6 @@ sudo pacman -S python-sphinx<br>
 </td></tr>
 </table>
 
-<div>
 ### Download, build and install bakefile
 `cd ~/Development`<br>
 `wget http://sourceforge.net/projects/bakefile/files/bakefile/0.2.9/bakefile-0.2.9.tar.gz`<br>
@@ -41,14 +40,11 @@ sudo pacman -S python-sphinx<br>
 `cd bakefile-0.2.9`<br>
 `./configure && make `<br>
 `sudo make install`
-</div>
 
-<div>
 ### Disable Selinux (for CentOS only)<br>
 `sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux`<br>
 `sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config`<br>
 `setenforce 0`<br>
-</dev>
 
 3. Install wxWidgets 3.1.0 or higher
 `git clone https://github.com/wxWidgets/wxWidgets wxWidgets-3.1.0`
