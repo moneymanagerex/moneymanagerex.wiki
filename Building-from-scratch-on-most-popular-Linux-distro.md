@@ -66,3 +66,12 @@ sudo pacman -S python-sphinx<br>
     `cd release`<br>
     `../configure LIBS="-ldl"`<br>
     `make`<br>
+
+
+
+../configure --prefix=/usr \
+--enable-unicode \
+--enable-shared \
+--with-wxshared \
+--with-gtk \
+--with-wx-config=/usr/lib/wx/config/gtk2-unicode-3.0
