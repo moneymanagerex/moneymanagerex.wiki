@@ -1,7 +1,7 @@
 #How to build and install mmex (development release)
 1. Install required packages/dependences
 <table>
-<tr><th>Debian/Ubuntu</th><th>CentOS-7</th><th>SuSe</th></tr>
+<tr><th>Debian/Ubuntu</th><th>CentOS-7</th></tr>
 <tr><td nowrap>sudo apt-get install g++-multilib<br>
 sudo apt-get install automake<br>
 sudo apt-get install python-dev<br>
@@ -16,12 +16,27 @@ sudo apt-get install git</td>
 `yum install epel-release -y`<br>
 `yum install webkitgtk-devel bakefile -y`<br>
 </td>
+</tr>
+</table>
+
+<table>
+<tr><th>Arch</th><th>CentOS-7</th><th>SuSe</th></tr>
+<tr>
+<td nowrap>
+sudo pacman -S git<br>
+sudo pacman -S automake<br>
+sudo pacman -S gettext<br>
+sudo pacman -S python<br>
+sudo pacman -S python-sphinx<br>
+</td>
 <td nowrap>`zypper se -t pattern devel`<br>
 `zypper install python-devel libcanberra-devel`<br>
 
 `zypper install install subversion`<br>
 </td></tl>
 </table>
+
+
 
 <div>
 `# Disable Selinux for CentOS<br>
