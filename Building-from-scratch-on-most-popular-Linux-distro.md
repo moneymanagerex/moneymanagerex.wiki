@@ -46,16 +46,16 @@ sudo pacman -S python-sphinx<br>
 `sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config`<br>
 `setenforce 0`<br>
 
-3. Install wxWidgets 3.1.0 or higher
-`git clone https://github.com/wxWidgets/wxWidgets wxWidgets-3.1.0`
-`git checkout tags/v3.1.0`
+### Install wxWidgets 3.1.0 or higher
+`git clone https://github.com/wxWidgets/wxWidgets wxWidgets-3.1.0`<br>
+`git checkout tags/v3.1.0`<br>
 `cd wxWidgets-3.1.0`<br>
 `./configure --disable-debug --enable-monolithic`<br>
 `make && make install`<br>
-?? `echo '/usr/local/lib' > /etc/ld.so.conf.d/wxWidgets.conf`
+?? `echo '/usr/local/lib' > /etc/ld.so.conf.d/wxWidgets.conf`<br>
 `ldconfig`
 
-4. Get mmex source<br>
+### Get mmex source
 `git clone https://github.com/moneymanagerex/moneymanagerex`<br>
 `cd moneymanagerex`<br>
 `git submodule update --init`<br>
