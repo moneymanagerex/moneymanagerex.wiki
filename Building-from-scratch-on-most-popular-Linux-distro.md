@@ -20,7 +20,7 @@ sudo apt-get install git</td>
 </table>
 
 <table>
-<tr><th>Arch</th><th>CentOS-7</th><th>SuSe</th></tr>
+<tr><th>Arch</th><th>SuSe</th></tr>
 <tr>
 <td nowrap>
 sudo pacman -S git<br>
@@ -33,14 +33,22 @@ sudo pacman -S python-sphinx<br>
 `zypper install python-devel libcanberra-devel`<br>
 
 `zypper install install subversion`<br>
-</td></tl>
+</td></tr>
 </table>
 
-
+<div>
+Download, build and install bakefile (optional)
+`cd ~/Development
+wget http://sourceforge.net/projects/bakefile/files/bakefile/0.2.9/bakefile-0.2.9.tar.gz
+tar xfz bakefile-0.2.9.tar.gz
+cd bakefile-0.2.9
+./configure && make 
+sudo make install`
+</div>
 
 <div>
-`# Disable Selinux for CentOS<br>
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux<br>
+# Disable Selinux for CentOS<br>
+`sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux<br>
 sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config<br>
 setenforce 0<br>
 `
