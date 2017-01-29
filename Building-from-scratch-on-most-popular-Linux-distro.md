@@ -1,5 +1,6 @@
 #How to build and install mmex (development release)
-1. Install required packages/dependences
+1. `mkdir ~/Development && cd ~/Development`
+2. Install required packages/dependences
 <table>
 <tr><th>Debian/Ubuntu</th><th>CentOS-7</th></tr>
 <tr><td nowrap>sudo apt-get install g++-multilib<br>
@@ -17,9 +18,6 @@ sudo apt-get install git</td>
 `yum install webkitgtk-devel bakefile -y`<br>
 </td>
 </tr>
-</table>
-
-<table>
 <tr><th>Arch</th><th>SuSe</th></tr>
 <tr>
 <td nowrap>
@@ -31,38 +29,37 @@ sudo pacman -S python-sphinx<br>
 </td>
 <td nowrap>`zypper se -t pattern devel`<br>
 `zypper install python-devel libcanberra-devel`<br>
-
 `zypper install install subversion`<br>
 </td></tr>
 </table>
 
 <div>
-Download, build and install bakefile (optional)
-`cd ~/Development
-wget http://sourceforge.net/projects/bakefile/files/bakefile/0.2.9/bakefile-0.2.9.tar.gz
-tar xfz bakefile-0.2.9.tar.gz
-cd bakefile-0.2.9
-./configure && make 
-sudo make install`
+### Download, build and install bakefile
+`cd ~/Development`<br>
+`wget http://sourceforge.net/projects/bakefile/files/bakefile/0.2.9/bakefile-0.2.9.tar.gz`<br>
+`tar xfz bakefile-0.2.9.tar.gz`<br>
+`cd bakefile-0.2.9`<br>
+`./configure && make `<br>
+`sudo make install`
 </div>
 
 <div>
-# Disable Selinux for CentOS<br>
-`sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux<br>
-sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config<br>
-setenforce 0<br>
-`
+### Disable Selinux (for CentOS only)<br>
+`sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/sysconfig/selinux`<br>
+`sed -i 's/\(^SELINUX=\).*/\SELINUX=disabled/' /etc/selinux/config`<br>
+`setenforce 0`<br>
 </dev>
 
-2. Install wxWidgets 3.1.0 or higher
-<table>
-<tr><th>Debian/Ubuntu</th><th>CentOS-7</th><th>SuSe</th></tr>
-<tr><td nowrap><br>
-<td></td><td></td></tl>
-</table>
+3. Install wxWidgets 3.1.0 or higher
+`git clone https://github.com/wxWidgets/wxWidgets wxWidgets-3.1.0`
+`git checkout tags/v3.1.0`
+`cd wxWidgets-3.1.0`<br>
+`./configure --disable-debug --enable-monolithic`<br>
+`make && make install`<br>
+?? `echo '/usr/local/lib' > /etc/ld.so.conf.d/wxWidgets.conf`
+`ldconfig`
 
 4. Get mmex source<br>
-`mkdir ~/Development && cd ~/Development`<br>
 `git clone https://github.com/moneymanagerex/moneymanagerex`<br>
 `cd moneymanagerex`<br>
 `git submodule update --init`<br>
