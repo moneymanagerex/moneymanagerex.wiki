@@ -48,8 +48,8 @@ sudo pacman -S python-sphinx<br>
 
 ### Install wxWidgets 3.1.0 or higher
 `git clone https://github.com/wxWidgets/wxWidgets wxWidgets-3.1.0`<br>
-`git checkout tags/v3.1.0`<br>
 `cd wxWidgets-3.1.0`<br>
+`git checkout tags/v3.1.0`<br>
 `./configure --disable-debug --enable-monolithic`<br>
 `make && make install`<br>
 ?? `echo '/usr/local/lib' > /etc/ld.so.conf.d/wxWidgets.conf`<br>
