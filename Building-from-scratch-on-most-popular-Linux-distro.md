@@ -26,6 +26,7 @@ sudo pacman -S automake<br>
 sudo pacman -S gettext<br>
 sudo pacman -S python<br>
 sudo pacman -S python-sphinx<br>
+sudo pacman -S libwebkit<br>
 </td>
 <td nowrap>`zypper se -t pattern devel`<br>
 `zypper install python-devel libcanberra-devel`<br>
