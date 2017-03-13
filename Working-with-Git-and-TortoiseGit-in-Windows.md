@@ -19,14 +19,16 @@ Any file within the project can now be modified accordingly. We can also add new
 
 **Adding new files**
    1. Use the TortoiseGit command: **Add**.
-   2. This tells Git that we have a new file to tracked.
+   2. This tells Git that we have a new file to be tracked.
 
 **Our changes are made to our local Git working repository only.**
    * Use the TortoiseGit command: **commit..** to save any change.
    * Use the TortoiseGit command: **Revert** to abort any changes made. Changed files end up in the Recycle Bin
 
 ## Combining small changes to a significant change
-As we continually keep making small changes, using the command **commit** to save our changes, Git records all the small change points. While these small changes can assist us when we are developing and debugging, these small commits may serve no useful purpose in keeping them. To combine all these small changes to a single change we would do the following:
+When working on a functionality that we continually keep saving our small changes, using the command **commit**, Git creates a save point for all our small changes. While these small changes can assist us when we are developing and debugging, these small commits may serve no useful purpose in keeping them. If this is the case then we can combine our work into a single commit. If our commits provide different functionality or affect different sections then we may decide to keep these save points to make it clear to others of the change process.
+
+To combine all these small changes to a single change we would do the following:
 
 1. Use the TortoiseGit command: **Git Show Log**
 2. Select the commit point before our first commit in our series of small commits.
@@ -36,6 +38,7 @@ As we continually keep making small changes, using the command **commit** to sav
    * This will remove all the commit points above this point in our local Git repository only.
    * The working files that we have progressively changed remain untouched in our project.
    * The changed files now show up in Git as uncommitted changes.
+   * Any new file must be added again because we have reset the git repository.
 5. Make a new Commit to our local Git repository.
    * This commit will contain all the changes we made, but saved as a single commit.
    * All the small change points are lost, unless we have saved these in a remote repository somewhere.
@@ -46,7 +49,7 @@ As we continually keep making small changes, using the command **commit** to sav
 ## Submitting our work to the main project on GitHub.
 Projects on GitHub are stored as reference repositories. Most projects are write protected so we cannot directly save changes to the main project. To overcome this we need our own reference repository where we can save our changes using the command **push**.
 
-Within GitHub, we would use the GitHub command **Fork** to obtain our own copy of the reference repository. We would _push_ our changes to our GitHub repository. We would then create a **Pull Request** directed to the main branch.
+Within GitHub, we would use the GitHub command **Fork** to obtain our own copy of the reference repository. We would _push_ our changes to our GitHub repository. We would then create a **Pull Request** directed to the branch we are working on, which in most cases is the master branch.
 
 **Note:** If we have created a _Pull Request_, then have found a problem with it, we can either:
    1. _push_ the fix to our Git repository with the open _pull request_
