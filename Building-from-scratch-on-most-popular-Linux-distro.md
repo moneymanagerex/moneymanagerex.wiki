@@ -1,21 +1,15 @@
-#How to build and install mmex (development release)
+# How to build and install mmex (development release)
 1. `mkdir ~/Development && cd ~/Development`
 2. Install required packages/dependences
 <table>
-<tr><th>Debian/Ubuntu</th><th>CentOS-7</th></tr>
-<tr><td nowrap>sudo apt-get install g++-multilib<br>
-sudo apt-get install automake<br>
-sudo apt-get install python-dev<br>
-sudo apt-get install libgtk-3-dev<br>
-sudo apt-get install webkitgtk-3.0<br>
-sudo apt-get install lintian<br>
-sudo apt-get install git</td>
-<td nowrap>`yum groupinstall "Development Tools" -y`<br>
-`yum install python-devel libcanberra-devel`<br>
-`yum install PackageKit-gtk3-module -y`<br>
-# Intall EPEL so you can get <br>few other dependencies<br>
-`yum install epel-release -y`<br>
-`yum install webkitgtk-devel bakefile -y`<br>
+<tr><th>Debian/Ubuntu</th><th>CentOS/Fedora</th></tr>
+<tr><td nowrap>
+<a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.Fedora.md">Readme</a><br />
+Docker <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Fedora.clang">Clang</a> or <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Fedora.gcc">gcc</a> example
+</td>
+<td nowrap>
+<a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.Ubuntu.md">Readme</a><br />
+Docker <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Ubuntu.clang">Clang</a> or <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Ubuntu.gcc">gcc</a> example
 </td>
 </tr>
 <tr><th>Arch</th><th>SuSe</th></tr>
@@ -28,9 +22,10 @@ sudo pacman -S python<br>
 sudo pacman -S python-sphinx<br>
 sudo pacman -S libwebkit<br>
 </td>
-<td nowrap>`zypper se -t pattern devel`<br>
-`zypper install python-devel libcanberra-devel`<br>
-`zypper install install subversion`<br>
+<td nowrap>
+<a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.openSUSE.md">Readme</a><br />
+Docker Clang or gcc example
+<br>
 </td></tr>
 </table>
 
