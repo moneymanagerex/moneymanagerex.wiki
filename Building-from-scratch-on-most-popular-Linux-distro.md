@@ -3,11 +3,12 @@
 2. Install required packages/dependences
 <table>
 <tr><th>Debian/Ubuntu</th><th>CentOS/Fedora</th></tr>
+<tr>
 <td nowrap>
 <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.Ubuntu.md">Readme</a><br />
 Docker <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Ubuntu.clang">Clang</a> or <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Ubuntu.gcc">gcc</a> example
 </td>
-<tr><td nowrap>
+<td nowrap>
 <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.Fedora.md">Readme</a><br />
 Docker <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Fedora.clang">Clang</a> or <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.Fedora.gcc">gcc</a> example
 </td>
