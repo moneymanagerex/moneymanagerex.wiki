@@ -25,7 +25,7 @@ sudo pacman -S libwebkit<br>
 </td>
 <td nowrap>
 <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/doc/INSTALL.openSUSE.md">Readme</a><br />
-Docker Clang or gcc example
+Docker <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.openSUSE.clang">Clang</a> or <a href="https://github.com/moneymanagerex/moneymanagerex/blob/master/dockers/Dockerfile.openSUSE.gcc">gcc</a> example
 <br>
 </td></tr>
 </table>
