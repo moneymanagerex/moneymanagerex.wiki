@@ -1,10 +1,18 @@
 ## git commands for daily usage
 
-<table><tr bgcolor="#FFFFFF"><th align="left">git clone </th><th>copy a git repository</th><th>
-
- <a target="new" href="http://git-scm.com/docs/git-clone">docs</a> &nbsp;</th><th>
-      <a target="new" href="http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository">book</a></th></tr></table>
- 
+<table>
+  <tr bgcolor="#FFFFFF">
+    <th align="left">git clone </th>
+    <th>copy a git repository</th>
+    <th><a target="new" href="http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository#Cloning-an-Existing-Repository">book</a></th>
+    <th><a target="new" href="http://git-scm.com/docs/git-clone">git clone</a> &nbsp;</th>
+  </tr>
+  <tr>
+    <th><a target="new" href="https://git-scm.com/book/en/v2/Git-Branching-Rebasing">Git Book: Rebasing</a></th>
+    <th><a target="new" href="https://git-scm.com/docs/git-rebase">git rebase</a></th>
+  </tr>
+</table>
+<br>
 
 git clone https://github.com/moneymanagerex/moneymanagerex mmex
 
