@@ -8,11 +8,11 @@ How to create new scalable built-in into c++ code icons:
    1.3 Past the heart into main image. It will looks like this:
  [link](https://github.com/moneymanagerex/moneymanagerex/blob/master/graphics/cash_account.svg)
 
-2. Scale an svg image canvas to 48*48 (Shift+Ctrl+D) and scale objects to include them into the canvas.
+2. Scale an svg image canvas to 48x48 (Shift+Ctrl+D) and scale objects to include them into the canvas.
 
 3. Export into a raster (Shift+Ctrl+E)
 
- 3.1 Save as four png images 16*16, 24*24, 32*32, 48*48 named cash, cash24, cash32, cash48
+ 3.1 Save as four png images 16x16, 24x24, 32x32, 48x48 named cash, cash24, cash32, cash48
 
   3.2 (Optional) Open every image by The Gimp then revrite them itself as png.
 
