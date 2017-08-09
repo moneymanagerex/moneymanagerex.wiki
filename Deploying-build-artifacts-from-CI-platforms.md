@@ -62,14 +62,29 @@ worker for this user and repo combination only.
 3. Select `Environment` from left side menu  
    or  
    Navigate to `https://ci.appveyor.com/project/USER/REPO/settings/environment` URL
-3. Click `Add variable` link
-4. Enter `api_key` into name field and GitHub token into value field
-5. Click on the :lock: lock icon on the right to *toggle variable encryption*
-6. Click `Save` button at the bottom of the page
+4. Click `Add variable` link
+5. Enter `api_key` into name field and GitHub token into value field
+6. Click on the :lock: lock icon on the right to *toggle variable encryption*
+7. Click `Save` button at the bottom of the page
 
 ### GitHub
 
+1. You must clone git repo and [verify your email address][GitHub email] at GitHub before
+2. Login and go to https://github.com/settings/tokens to [manage tokens][GitHub tokens]
+3. Click `Generate new token` button and confirm password
+4. Put some descriptive text like *deployment from Travis* into
+   `Token description` field
+5. Select `public_repo` scope **only**
+6. Click `Generate token` button at the bottom of the page
+7. Copy displayed token to the CI platform - its value cannot be displayed later!
+8. You can regenerate lost token using `Edit` button on this page
+   and then `Regenerate token`
+
+GitHub token is connected to specific user not repo.
+
 ### packagecloud
+
+TBC
 
 ## Working examples
 
@@ -92,3 +107,5 @@ worker for this user and repo combination only.
 [travis.yml]: https://github.com/moneymanagerex/moneymanagerex/blob/master/.travis.yml
 [appveyor.yml]: https://github.com/moneymanagerex/moneymanagerex/blob/master/appveyor.yml
 [clone git repo]: https://help.github.com/articles/cloning-a-repository/
+[GitHub tokens]: https://help.github.com/articles/creating-a-personal-access-token-for-the-command-line/
+[GitHub email]: https://help.github.com/articles/verifying-your-email-address
