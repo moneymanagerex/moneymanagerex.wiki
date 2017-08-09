@@ -2,7 +2,7 @@
 
 There are ready to use [Travis] and [AppVeyor] scripts distributed with MMEX sources. They can be used not only by offical MMEX repo but by all interested developers too.
 
-These scripts cover deployment part too. Artifacts build on CI platform can be distributed (aka deployed) to:
+These scripts cover deployment part too. Artifacts build on CI platform can be distributed (aka deployed):
 * from Travis to [GitHub Releases]
 * from Travis to [packageloud] (only deb or rpm packages)
 * from AppVeyor to [GitHub Releases]
@@ -56,6 +56,16 @@ Values are encrypted with specific Travis repo private key and can be decrypted 
 worker for this user and repo combination only.
 
 ### AppVeyor
+
+1. Login and select repository (crate account and attach git repo earlier)
+2. Click `SETTINGS` on the middle of the screen below repo name
+3. Select `Environment` from left side menu  
+   or  
+   Navigate to `https://ci.appveyor.com/project/USER/REPO/settings/environment` URL
+3. Click `Add variable` link
+4. Enter `api_key` into name field and GitHub token into value field
+5. Click on the :lock: lock icon on the right to *toggle variable encryption*
+6. Click `Save` button at the bottom of the page
 
 ### GitHub
 
