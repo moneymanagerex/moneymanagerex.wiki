@@ -1,0 +1,84 @@
+# Deploying build artifacts from CI platforms
+
+There are ready to use [Travis] and [AppVeyor] scripts distributed with MMEX sources. They can be used not only by offical MMEX repo but by all interested developers too.
+
+These scripts cover deployment part too. Artifacts build on CI platform can be distributed (aka deployed) to:
+* from Travis to [GitHub Releases]
+* from Travis to [packageloud] (only deb or rpm packages)
+* from AppVeyor to [GitHub Releases]
+
+There are many additional possibilities for [Travis][Travis deploy] or [AppVeyor][AppVeyor deploy] not currently used in MMEX sources.
+
+## Secret tokens
+
+To upload any files to target platform user must have account created and authenticate using credentials. Hosting platforms offer plain password or secure tokens authorization. Access level can be granted to all account functions or to store files only.
+
+For security reason passwords or tokens cannot be stored in the same place as open-source files (i.e. git repo). They can be stored in public place only after encryption with PKI so only designated person can decrypt it.
+CI platform allows to mark some user data as secure and never displays it in logs, webpages etc.
+
+Possibility to have multiple separate tokens dedicated to different project or propouses and ability to revoke them is main tokens advantage over passwords.
+
+## Branch vs repo configuration
+
+Secure encrypted passwords/tokens can be assigned to specific branch, version etc. or be used globally in the repo.
+Second approach is better for deploy scenario and is preferred way for building and publishing MMEX artifacts.
+
+Each user can have his own credentials for the given repo configured and all users can share the same build script in this scenario. All MMEX repo clones created by users are pre-configured to start building on free public CI platforms and deploy artifacts.
+
+Here are the requirements:
+1. User must [clone git repo] preserving [travis.yml] and [appveyor.yml] scripts  
+   These scripts cannot:
+   1. have hard-coded user and repository names
+   2. store hard-coded authorization tokens from specific user
+2. User must create own account on CI platform
+3. User can authorize CI platform to create webhooks to automatically start jobs on git push or must start CI manually
+4. User must create won account on target hosting platform
+5. User must get authorization token from target hosting platform
+6. User must configure CI platform to use secure encrypted tokens for deployment
+
+***Warning: appveyor.yml must be corrected - it uses hard-coded token now!***
+
+## Configuration HOWTO
+
+### Travis
+
+1. Login and select repository (crate account and attach git repo earlier)
+2. Click `More options` button on the right and select `Settings`  
+   or  
+   Navigate to `https://travis-ci.org/USER/REPO/settings` URL
+3. Scroll to [`Environment Variables`][Travis tokens] section
+4. Enter `api_key` into name field and GitHub token into value field
+5. Check if *Display value in build log* option is set to `OFF` and click `Add` button
+6. Enter `PACKAGECLOUD_TOKEN` into name field and packagecloud token into value field
+7. Check if *Display value in build log* option is set to `OFF` and click `Add` button
+
+Values are encrypted with specific Travis repo private key and can be decrypted by Travis
+worker for this user and repo combination only.
+
+### AppVeyor
+
+### GitHub
+
+### packagecloud
+
+## Working examples
+
+[MMEX Travis builds] |
+[MMEX AppVeyor builds] |
+[MMEX releases] |
+[MMEX deb/rpm repo]
+
+[Travis]: https://travis-ci.org/dashboard
+[AppVeyor]: https://ci.appveyor.com/
+[GitHub Releases]: https://help.github.com/articles/about-releases/
+[packageloud]: https://packagecloud.io/
+[Travis deploy]: https://docs.travis-ci.com/user/deployment/
+[AppVeyor deploy]: https://www.appveyor.com/docs/deployment/#overview
+[Travis tokens]: https://docs.travis-ci.com/user/environment-variables/#Defining-Variables-in-Repository-Settings
+[MMEX Travis builds]: https://travis-ci.org/moneymanagerex/moneymanagerex/branches
+[MMEX AppVeyor builds]: https://ci.appveyor.com/project/guanlisheng/moneymanagerex/history
+[MMEX releases]: https://github.com/moneymanagerex/moneymanagerex/releases
+[MMEX deb/rpm repo]: https://packagecloud.io/moneymanagerex/moneymanagerex
+[travis.yml]: https://github.com/moneymanagerex/moneymanagerex/blob/master/.travis.yml
+[appveyor.yml]: https://github.com/moneymanagerex/moneymanagerex/blob/master/appveyor.yml
+[clone git repo]: https://help.github.com/articles/cloning-a-repository/
