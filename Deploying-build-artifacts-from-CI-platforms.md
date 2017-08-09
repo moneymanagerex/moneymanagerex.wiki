@@ -69,7 +69,7 @@ worker for this user and repo combination only.
 
 ### GitHub
 
-1. You must clone git repo and [verify your email address][GitHub email] at GitHub before
+1. You must [clone git repo] and [verify your email address][GitHub email] at GitHub before
 2. Login and go to https://github.com/settings/tokens to [manage tokens][GitHub tokens]
 3. Click `Generate new token` button and confirm password
 4. Put some descriptive text like *deployment from Travis* into
@@ -84,7 +84,14 @@ GitHub token is connected to specific user not repo.
 
 ### packagecloud
 
-TBC
+1. Login (crate account and repo earlier)
+2. Click on the avatar in upper right corner to open menu
+2. Select `API token` from left side menu  
+   or  
+   Navigate to https://packagecloud.io/api_token
+4. Click `copy` button to copy displayed token
+
+Packagecloud token is connected to specific user not repo.
 
 ## Working examples
 
