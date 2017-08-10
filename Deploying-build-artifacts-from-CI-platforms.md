@@ -47,7 +47,7 @@ Here are the requirements:
    or  
    Navigate to `https://travis-ci.org/USER/REPO/settings` URL
 3. Scroll to [`Environment Variables`][Travis tokens] section
-4. Enter `api_key` into name field and GitHub token into value field
+4. Enter `GitHub_auth_token` into name field and GitHub token into value field
 5. Check if *Display value in build log* option is set to `OFF` and click `Add` button
 6. Enter `PACKAGECLOUD_TOKEN` into name field and packagecloud token into value field
 7. Check if *Display value in build log* option is set to `OFF` and click `Add` button
@@ -63,7 +63,7 @@ worker for this user and repo combination only.
    or  
    Navigate to `https://ci.appveyor.com/project/USER/REPO/settings/environment` URL
 4. Click `Add variable` link
-5. Enter `api_key` into name field and GitHub token into value field
+5. Enter `GitHub_auth_token` into name field and GitHub token into value field
 6. Click on the :lock: lock icon on the right to *toggle variable encryption*
 7. Click `Save` button at the bottom of the page
 
