@@ -36,8 +36,6 @@ Here are the requirements:
 5. User must get authorization token from target hosting platform
 6. User must configure CI platform to use secure encrypted tokens for deployment
 
-***Warning: appveyor.yml must be corrected - it uses hard-coded token now!***
-
 ## Configuration HOWTO
 
 ### Travis
