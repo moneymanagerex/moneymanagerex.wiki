@@ -100,7 +100,7 @@ Packagecloud token is connected to specific user not repo.
 [MMEX releases] |
 [MMEX deb/rpm repo]
 
-[Travis]: https://travis-ci.org/dashboard
+[Travis]: https://travis-ci.org/
 [AppVeyor]: https://ci.appveyor.com/
 [GitHub Releases]: https://help.github.com/articles/about-releases/
 [packageloud]: https://packagecloud.io/
@@ -108,7 +108,7 @@ Packagecloud token is connected to specific user not repo.
 [AppVeyor deploy]: https://www.appveyor.com/docs/deployment/#overview
 [Travis tokens]: https://docs.travis-ci.com/user/environment-variables/#Defining-Variables-in-Repository-Settings
 [MMEX Travis builds]: https://travis-ci.org/moneymanagerex/moneymanagerex/branches
-[MMEX AppVeyor builds]: https://ci.appveyor.com/project/guanlisheng/moneymanagerex/history
+[MMEX AppVeyor builds]: https://ci.appveyor.com/project/moneymanagerex/moneymanagerex/history
 [MMEX releases]: https://github.com/moneymanagerex/moneymanagerex/releases
 [MMEX deb/rpm repo]: https://packagecloud.io/moneymanagerex/moneymanagerex
 [travis.yml]: https://github.com/moneymanagerex/moneymanagerex/blob/master/.travis.yml
