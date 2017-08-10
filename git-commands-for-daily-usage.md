@@ -23,7 +23,7 @@ git reset --mixed
 
 git log --all --pretty=format:"%h %cd %s (%an)" --since='7 days ago'
 
-###Branches
+### Branches
 git checkout -b vomikan_dev
 
 git push origin vomikan_dev
@@ -34,7 +34,7 @@ git branch -D vomikan_dev
 
 git push origin --delete vomikan_dev
 
-###Submodule update:
+### Submodule update:
 cd ChartNew.js
 git checkout master
 git pull origin master
@@ -48,7 +48,7 @@ Now push your new version of the main project:
 ~~~~~
 git push origin master
 ~~~~~
-###Tags
+### Tags
 ~~~~~
 git tag -l
 git tag -a v1.2.8 -m "ver. 1.2.8 release"
