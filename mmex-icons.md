@@ -5,8 +5,8 @@ How to create new scalable built-in into c++ code icons:
 
   1.2 Select then copy a heart from image above.
 
-   1.3 Past the heart into main image. It will looks like this:
- [link](https://github.com/moneymanagerex/moneymanagerex/blob/master/graphics/cash_account.svg)
+   1.3 Past the heart into main image. It will looks like this: <img src="https://github.com/moneymanagerex/Art/blob/master/PC/SVG/cash_account.svg" height="32" width="32">
+ [link](https://github.com/moneymanagerex/Art/blob/master/PC/SVG/cash_account.svg)
 
 2. Scale an svg image canvas to 48x48 (Shift+Ctrl+D) and scale objects to include them into the canvas.
 
