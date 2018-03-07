@@ -112,7 +112,7 @@ When the branches become out of line, that is, the push does not work after perf
 
 Within GitHub, because we generally do not have **push** access to the main project, we create a **pull request** from our **forked** repository to the master project repository. This will then be evaluated and processed accordingly.
 
-## Keeping Repositories Synchronises
+## Keeping Repositories Synchronised
 To update all repositories of the project, it is best to perform a **Remote Update**, followed by a **Pull** against the **upstream** branch. This will then possibly require a **push** or **push with force** against our repositories. A **push with force** is only required if the repository/branch becomes misaligned with the **master** branch. This keeps everything in order.
 
 When creating a patch or adding new functionality to an existing project, it is possibly a good idea to add these to a separate branch and using the commit/fetch-rebase options to maintain the changes. This in time becomes a personal choice.
