@@ -14,6 +14,7 @@
    3. Double clik (or press `Edit` button)
    4. Enter right currency symbol (like USD, EUR etc.) into `Currency Symbol` then press `OK` button. You can find right currency symbol at [ISO 4217 Maintenance Agency](https://www.currency-iso.org/) website in xls or XML lists [here](https://www.currency-iso.org/en/home/tables/table-a1.html) or [here](https://www.currency-iso.org/en/home/tables/table-a3.html).
    6. Repeat from step 3 above to verify all currencies are fixed
+
 5. Download [duplicated_symbol_in_used_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/duplicated_symbol_in_used_curr.mmdbg)
 6. Run duplicated_symbol_in_used_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
 7. If there are any accounts listed at the end of debug window:
@@ -27,4 +28,9 @@
    5. Press `OK` button to close Edit Account dialog
    6. Repeat from step 6 above to verify all currencies are fixed
 
-TBC
+8. Download [remove_all_unused_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/remove_all_unused_curr.mmdbg)
+9. Run remove_all_unused_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
+10. Exit from MMEX
+11. Open your database with MMEX v1.4.0 - your database should be upgraded to new version without errors now
+12. Download [currencies_update_patch.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/currencies_update_patch.mmdbg)
+13. Run currencies_update_patch.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
