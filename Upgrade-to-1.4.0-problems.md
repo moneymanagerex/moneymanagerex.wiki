@@ -1,7 +1,19 @@
 # Solutions for problems user may encounter during the upgrade to MMEX v1.4.0
 
 ## Table of contents
+* [Windows protected your PC](#windows-protected-your-pc)
 * [UNIQUE constraint failed: CURRENCYFORMATS_V1_NEW.CURRENCY_SYMBOL](#unique-constraint-failed-currencyformats_v1_newcurrency_symbol)
+
+## Windows protected your PC
+
+### Symptom
+Windows don't allow to run MMEX executable displaying following pop-up:
+
+![screenshot 22](https://user-images.githubusercontent.com/3155552/39425707-e790c62c-4c7c-11e8-993b-552983f5ef69.png)
+
+### Solution
+
+Read TechRepublic article [Built-in SmartScreen technology provides extra protection in Windows 8](https://www.techrepublic.com/blog/windows-and-office/built-in-smartscreen-technology-provides-extra-protection-in-windows-8/) for details how to configure SmartScreen to allow run non-signed applications in Windows 8 & 10.
 
 ## UNIQUE constraint failed: CURRENCYFORMATS_V1_NEW.CURRENCY_SYMBOL
 
