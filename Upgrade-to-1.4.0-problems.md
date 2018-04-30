@@ -37,9 +37,11 @@ Upgrade fails with following message:
    5. Press `OK` button to close Edit Account dialog
    6. Repeat from step 6 above to verify all currencies are fixed
 
-8. Download [remove_all_unused_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/remove_all_unused_curr.mmdbg)
-9. Run remove_all_unused_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
-10. Exit from MMEX
-11. Open your database with MMEX v1.4.0 - your database should be upgraded to new version without errors now
-12. Download [currencies_update_patch.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/currencies_update_patch.mmdbg)
-13. Run currencies_update_patch.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
+8. Download [remove_all_unused_curr_history.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/remove_all_unused_curr_history.mmdbg)
+9. Run remove_all_unused_curr_history.mmdbg script using `Tools`->`Database`->`Database Debug` menu command. It's OK if this fails with `no such table: CURRENCYHISTORY_V1` error
+10. Download [remove_all_unused_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/remove_all_unused_curr.mmdbg)
+11. Run remove_all_unused_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
+12. Exit from MMEX
+13. Open your database with MMEX v1.4.0 - your database should be upgraded to new version without errors now
+14. Download [currencies_update_patch.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/currencies_update_patch.mmdbg)
+15. Run currencies_update_patch.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
