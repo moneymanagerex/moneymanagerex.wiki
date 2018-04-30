@@ -23,6 +23,8 @@
    1. Open `Accounts`->`Edit Account` menu command, select account listed in debug window and press `OK`
    2. Press `Currency` button to change currency
    3. You must select only one currency for your all accounts using the same currency symbol like USD or EUR. You cannot use i.ex. *EURO*, *My euro* and *EURO-ITALY* in your accounts configuration if they use same EUR symbol. You should use only one of them and leave the rest unused.
-   4. Repeat from step 6 above to verify all currencies are fixed
+   4. Press `Select` button after selecting right list item in the left panel
+   5. Press `OK` button to close Edit Account dialog
+   6. Repeat from step 6 above to verify all currencies are fixed
 
 TBC
