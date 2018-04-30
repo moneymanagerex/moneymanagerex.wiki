@@ -1,7 +1,12 @@
-# UNIQUE constraint failed: CURRENCYFORMATS_V1_NEW.CURRENCY_SYMBOL
-## symptom
+# Solutions for problems user may encounter during the upgrade to MMEX v1.4.0
+
+## Table of contents
+* [UNIQUE constraint failed: CURRENCYFORMATS_V1_NEW.CURRENCY_SYMBOL](#unique-constraint-failed-currencyformats_v1_newcurrency_symbol)
+
+## UNIQUE constraint failed: CURRENCYFORMATS_V1_NEW.CURRENCY_SYMBOL
+### symptom
 ![screenshot 2018-04-26 11 34 21](https://user-images.githubusercontent.com/6927151/39281133-8aeef274-4946-11e8-9ca9-306cd6e56fb2.png)
-## solution
+### solution
 1. Open your database with old MMEX version (i.e. v1.3.3)
 2. Download [empty_symbol_in_used_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/empty_symbol_in_used_curr.mmdbg)
 3. Run empty_symbol_in_used_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
