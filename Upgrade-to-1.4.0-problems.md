@@ -24,7 +24,7 @@ Upgrade fails with following message:
 
 ### Solution
 1. Srart MMEX version v1.3.3
-2. Open your database file. It you tried to open it with v1.4.0 earlier you should use backp copy with `_upgrade_v7_` in the filename.
+2. Open your database file. If you tried to open it with v1.4.0 earlier you should use backup copy with `_upgrade_v7_` in the filename.
 3. Download [empty_symbol_in_used_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/empty_symbol_in_used_curr.mmdbg)
 4. Run empty_symbol_in_used_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
 5. If there are any currencies listed at the end of debug window:
@@ -55,6 +55,6 @@ Upgrade fails with following message:
 11. Download [remove_all_unused_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/remove_all_unused_curr.mmdbg)
 12. Run remove_all_unused_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
 13. Exit from MMEX
-14. Open your database with MMEX v1.4.0 - your database should be upgraded to new version without errors now
+14. Open your database with MMEX v1.4.0. If you tried to open it with v1.4.0 earlier you should use backup copy with `_upgrade_v7_` in the filename. Your database should be upgraded to new version without errors now.
 15. Download [currencies_update_patch.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/currencies_update_patch.mmdbg)
 16. Run currencies_update_patch.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
