@@ -1,4 +1,4 @@
-##GitCop examines the commit subject line only.
+## GitCop examines the commit subject line only.
 
 All lines must be less than 72 characters.
 
