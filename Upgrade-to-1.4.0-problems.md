@@ -23,7 +23,7 @@ Upgrade fails with following message:
 ![screenshot 2018-04-26 11 34 21](https://user-images.githubusercontent.com/6927151/39281133-8aeef274-4946-11e8-9ca9-306cd6e56fb2.png)
 
 ### Solution
-1. Srart MMEX version v1.3.3
+1. Start MMEX version v1.3.3
 2. Open your database file. If you tried to open it with v1.4.0 earlier you should use backup copy with `_upgrade_v7_` in the filename.
 3. Download [empty_symbol_in_used_curr.mmdbg](https://raw.githubusercontent.com/moneymanagerex/database/master/debug_scripts/empty_symbol_in_used_curr.mmdbg)
 4. Run empty_symbol_in_used_curr.mmdbg script using `Tools`->`Database`->`Database Debug` menu command
