@@ -1,6 +1,10 @@
-## Download
+## Download and install
 * [Main download page](https://www.moneymanagerex.org/download)
 * [How to download nightly builds for Windows](https://github.com/moneymanagerex/moneymanagerex/wiki/How-to-download-the-mmex-build)
+* [Upgrade to 1.4.0 problems](https://github.com/moneymanagerex/moneymanagerex/wiki/Upgrade-to-1.4.0-problems)
+
+## Use
+* [Sync with Google Drive](https://github.com/moneymanagerex/moneymanagerex/wiki/Sync-with-Google-Drive)
 
 ## Develop
 * [GitCop](https://github.com/moneymanagerex/moneymanagerex/wiki/GitCop)
