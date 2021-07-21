@@ -1,5 +1,5 @@
 ## Download
-* See [Download Money Manager Ex](https://www.moneymanagerex.org/download)
+* [Main download page for Money Manager Ex](https://www.moneymanagerex.org/download)
 * [How to download nightly builds for Windows](https://github.com/moneymanagerex/moneymanagerex/wiki/How-to-download-the-mmex-build)
 
 ## Develop
