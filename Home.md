@@ -1,12 +1,12 @@
-## Stable Version (1.5.3)
+## Stable Version (1.5.4)
 
-<a href="https://linkify.me/idtUe7G"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/idtUe7G">MoneyManagerEx for Windows</a>
-
-
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.dmg">MoneyManagerEx for Mac</a>
+<a href="https://linkify.me/5wYrjBq"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/5wYrjBq">MoneyManagerEx for Windows</a>
 
 
-<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://s3.amazonaws.com/hicfiles.tc4ga.com/public/Juicebox.jar">MoneyManagerEx jar (Unix, Windows, etc.)</a>
+<a href="https://linkify.me/5wYrjBq"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/5wYrjBq">MoneyManagerEx for Mac</a>
+
+
+<a href="https://linkify.me/5wYrjBq"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/javalogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/5wYrjBq">MoneyManagerEx jar (Unix, Windows, etc.)</a>
 
 
 
