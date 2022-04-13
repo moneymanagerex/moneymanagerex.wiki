@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ## Download and install
 * [Main download page](https://www.moneymanagerex.org/download)
 * [How to download nightly builds for Windows](https://github.com/moneymanagerex/moneymanagerex/wiki/How-to-download-the-mmex-build)
