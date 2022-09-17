@@ -1,6 +1,6 @@
 
 ## Download and install
-* [Download](http://goo-gl.me/As68X)
+* [Download](http://goo-gl.me/IuhY7)
 * [How to download nightly builds for Windows](https://github.com/moneymanagerex/moneymanagerex/wiki/How-to-download-the-mmex-build)
 * [Upgrade to 1.4.0 problems](https://github.com/moneymanagerex/moneymanagerex/wiki/Upgrade-to-1.4.0-problems)
 
