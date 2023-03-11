@@ -1,7 +1,7 @@
 
 ## Download and install
-* [Download](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip)
-* [How to download nightly builds for Windows](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip)
+* [Download](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
+* [How to download nightly builds for Windows](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip)
 * [Upgrade to 1.4.0 problems](https://github.com/moneymanagerex/moneymanagerex/wiki/Upgrade-to-1.4.0-problems)
 
 ## Use
